@@ -1,0 +1,1 @@
+![GCP Hierarchy / Hierarquia GCP](https://cloud.google.com/billing/docs/images/resource-hierarchy-overview.png)
